@@ -1,5 +1,8 @@
 # Eclipse — Omarchy Screensaver
 
+![Eclipse — Omarchy Screensaver](docs/preview.gif)
+
+
 Celestial syzygy sphere rim-lit by branch-cut-free polar harmonic coronal silk veils, chromatic limb dispersion, and an orbiting gravitational lens arc. Adapts automatically to every Omarchy theme — velvety obsidian in dark themes and a Bauhaus sumi-ink disc on warm cotton paper in light themes.
 
 ## Install & Pick (`Omarchy edge` — Native Idle Screensaver)
